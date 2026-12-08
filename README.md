@@ -33,7 +33,7 @@ A continuous winding of 22 SWG super-enamelled copper wire was constructed on a 
 
 ### Final Transformer
 
-![Final assembled 200 VA autotransformer](images/final-transformer.jpg)
+![Final assembled 200 VA autotransformer](final-transformer.jpg)
 
 ### Implementation and Testing
 
@@ -71,7 +71,7 @@ All five measured tap voltages were within approximately 1% of their nominal val
 ## Files
 
 - `Project_Report_Group1_EEE206.pdf` – Detailed project report, including theoretical calculations, design methodology, construction, testing, results, and cost analysis.
-- `EEE206_Autotransformer_Final_Project.pptx` – Project presentation covering the design, implementation, experimental results, and team contributions.
+- `project_presentation_Group1_EEE206.pptx` – Project presentation covering the design, implementation, experimental results, and team contributions.
 
 ## Demonstration
 
