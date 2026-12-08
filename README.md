@@ -10,7 +10,7 @@ Unlike conventional two-winding transformers, an autotransformer utilizes a sing
 
 The project involved theoretical calculations, core and winding selection, hardware construction, tap extraction, insulation, and experimental verification through an open-circuit test.
 
-## Specifications / Methodology
+## Specifications
 
 | Parameter | Specification |
 |---|---|
@@ -57,7 +57,7 @@ All five measured tap voltages were within approximately 1% of their nominal val
 
 ### Open-Circuit Test Parameters
 
-| Parameter | Measured / Calculated Value |
+| Parameter | Value |
 |---|---:|
 | Open-Circuit Voltage | 230 V |
 | Open-Circuit Current | 0.55 A |
